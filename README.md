@@ -2,7 +2,7 @@
 
 A PostgreSQL rebuild of a Python/Excel-based MLB home-field advantage analysis, using raw Retrosheet game logs and the Lahman Database as source data. This project follows the same pipeline philosophy as [`cfb-sustained-win-rate`](https://github.com/patrickwconn/cfb-sustained-win-rate): build the metric from raw source data using CTEs and window functions, validating every stage against a known output.
 
-Original analysis published on [LinkedIn] and visualized on [Tableau Public — MLB Home-Field Advantage].
+Original analysis published on LinkedIn and visualized on https://public.tableau.com/app/profile/patrick.w.conn/viz/MLBHome-FieldAdvantage/MLBHomeAdvantage.
 
 ## Overview
 
